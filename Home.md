@@ -1,1 +1,3 @@
-Welcome to the beam_sdk_documentation wiki!
+# Beam SDK Documentation
+* Email triggers with Klaviyo
+* Email triggers with Mailchimp
