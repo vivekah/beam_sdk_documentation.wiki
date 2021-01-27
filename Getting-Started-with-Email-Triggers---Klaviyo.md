@@ -9,7 +9,7 @@ Because Klaviyo doesn't have a way to send transactional batch emails, triggers 
 # Getting Started
 
 1. Create an Event name to track. There are 2 ways to do this:
-   * Call our endpoint POST `/email-trigger/test/`
+   * Call our endpoint [POST `/email-trigger/test/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#post-email-triggertest)
       * `"recipient"` (string-email) is the recipient's email address (no email will send unless a Flow triggered by this event is already set up), e.g. `"hi@beamimpact.com"`
       * `"template"` (string, defaults to `"Test"`) is the name of the event you want to trigger, e.g. `"70 Percent Community Progress"`
    * Use the [Klaviyo Track API](https://www.klaviyo.com/docs#track) (Our endpoint uses the Klaviyo Track API)
@@ -20,10 +20,10 @@ Because Klaviyo doesn't have a way to send transactional batch emails, triggers 
    1. The process is [documented by Klaviyo here](https://help.klaviyo.com/hc/en-us/articles/360003165732-Guide-to-Using-Flows-to-Send-Transactional-Emails#how-to-create-a-transactional-email3), and outlined:
       1. Create the flow triggered by your new metric Event name.
       2. Contact Klaviyo's Customer Success Team to verify the email is transactional
-   2. You can test your flow by calling our endpoint POST `/email-trigger/test/` like in Step 1.
+   2. You can test your flow by calling our endpoint [POST `/email-trigger/test/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#post-email-triggertest) like in Step 1.
       * You can use dynamic email data, [documented by Klaviyo here](https://help.klaviyo.com/hc/en-us/articles/115002779071-Personalize-Flow-Emails-with-Dynamic-Event-Data)
       * When calling our endpoint, include `"global_properties"` (dict) as a dictionary of test data, e.g. `"{"data_name": "data_value"}"`
-3. Create the Beam email trigger. Call our endpoint PUT `/email-trigger/`
+3. Create the Beam email trigger. Call our endpoint [PUT `/email-trigger/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#put-email-trigger)
    * `"type"` (string) is the email trigger type: [`"community_progress"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#community-progress), [`"community_progress_restart"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#community-progress-restart), [`"user_progress"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#user-progress), or [`"user_progress_restart"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#user-progress-restart)
    * `"template"` (string, max length 100) is the name of your event
    * `"percent"` (float, min value 0.0, max value 1.0) is the decimal percentage progress needed to trigger this event, required for types [_community progress_](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#community-progress) and [_user progress_](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#user-progress), ignored for the rest
