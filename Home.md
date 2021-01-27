@@ -10,5 +10,5 @@
 * [Email Trigger Endpoints](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints)
    * [GET `/email-triggers/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#get-email-triggers)
    * [PUT `/email-trigger/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#put-email-trigger)
-   * [DELETE `/email-trigger/`]()
-   * [POST `/email-trigger/test/`]()
+   * [DELETE `/email-trigger/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#delete-email-trigger)
+   * [POST `/email-trigger/test/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#post-email-triggertest)
