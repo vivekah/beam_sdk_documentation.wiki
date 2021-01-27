@@ -12,7 +12,8 @@ Each email trigger can use a different template or share one, it is completely c
    1. The process is [documented by Mailchimp here](https://mailchimp.com/developer/transactional/docs/templates-dynamic-content/#creating-templates)
       * You can use dynamic content, [documented by Mailchimp here](https://mailchimp.com/developer/transactional/docs/templates-dynamic-content/#dynamic-content)
    2. You can test your template by calling our endpoint [POST `/email-trigger/test/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#post-email-triggertest)
-      * d
+      * `"recipient"` (string-email) is the email address of your test recipient
+      * `"template"` (string, max length 100) is your template ID
       * optionally to test dynamic content, include `"global_properties"` (dict) as a dictionary of test data, e.g. `"{"data_name": "data_value"}"`
 2. Create the Beam email trigger. Call our endpoint [PUT `/email-trigger/`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Endpoints#put-email-trigger)
    * `"type"` (string) is the email trigger type: [`"community_progress"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#community-progress), [`"community_progress_restart"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#community-progress-restart), [`"user_progress"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#user-progress), or [`"user_progress_restart"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#user-progress-restart)
