@@ -1,5 +1,5 @@
 # Beam SDK Documentation
-* [Getting Started with Email Triggers - Klaviyo](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo)
+* [Getting Started with Email Triggers - Klaviyo](https://github.com/vivekah/beam_sdk_documentation/wiki/Getting-Started-with-Email-Triggers---Klaviyo)
 * Getting Started with Email Triggers - Mailchimp
 * [Email Trigger Types](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types)
    * [Community Progress](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Trigger-Types#community-progress)
