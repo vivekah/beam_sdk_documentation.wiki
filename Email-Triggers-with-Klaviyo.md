@@ -4,7 +4,7 @@ You need to supply Beam with your Klaviyo account’s **public API key**.
 ## Special Notes
 Each email trigger can use a different event name/email flow or share one, it is completely customizable.
 
-Because Klaviyo doesn't have a way to send transactional batch emails, triggers with multiple recipients (_community progress_ and _community progress restart_) will trigger for each recipient individually.
+Because Klaviyo doesn't have a way to send transactional batch emails, triggers with multiple recipients ([_community progress_](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#community-progress) and [_community progress restart_](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#community-progress-restart)) will trigger for each recipient individually.
 
 # Getting Started
 
@@ -24,9 +24,9 @@ Because Klaviyo doesn't have a way to send transactional batch emails, triggers 
       * You can use dynamic email data, [documented by Klaviyo here](https://help.klaviyo.com/hc/en-us/articles/115002779071-Personalize-Flow-Emails-with-Dynamic-Event-Data)
       * When calling our endpoint, include `"global_properties"` (dict) as a dictionary of test data, e.g. `"{"data_name": "data_value"}"`
 3. Create the Beam email trigger. Call our endpoint PUT `/email-trigger/`
-   * `"type"` (string) is the email trigger type: `"community_progress"`, `"community_progress_restart"`, `"user_progress"`, or `"user_progress_restart"`
+   * `"type"` (string) is the email trigger type: [`"community_progress"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#community-progress), [`"community_progress_restart"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#community-progress-restart), [`"user_progress"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#user-progress), or [`"user_progress_restart"`](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#user-progress-restart)
    * `"template"` (string, max length 100) is the name of your event
-   * `"percent"` (float, min value 0.0, max value 1.0) is the decimal percentage progress needed to trigger this event, required for types _community progress_ and _user progress_, ignored for the rest
+   * `"percent"` (float, min value 0.0, max value 1.0) is the decimal percentage progress needed to trigger this event, required for types [_community progress_](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#community-progress) and [_user progress_](https://github.com/vivekah/beam_sdk_documentation/wiki/Email-Triggers-with-Klaviyo#user-progress), ignored for the rest
 
 Step 2.i must be done by you, but we can help with anything else which involves our endpoints. Just let us know and we can coordinate with you.
 
